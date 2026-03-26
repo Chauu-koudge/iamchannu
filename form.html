@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    
+ <form action="">
+     <fieldset><!--# it tells about to creat a box . -->
+        <legend>Enter the Details:-</legend> 
+        <table bgcolor="orange">
+            <tr>
+                <td>
+                    <label for="un">username</label>
+                </td>
+                <td>
+                    <input type="text" id="un" placeholder="username" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="pwd">password</label>
+                </td>
+                <td>
+                    <input type="text" id="pwd" placeholder="passeord" required>
+                </td>
+            </tr>
+           
+            <tr>
+                <td>
+                    <label for="mail">Email</label>
+                </td>
+                <td>
+                <input type="email" id="Email" placeholder="Enter MAIL-ID" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="date">DOB</label>
+                </td>
+                <td>
+                    <input type="date" id="date" name="date" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="num">number</label>
+                </td>
+                <td>
+                    <input type="tel" name="number" id="num">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="add">Address</label>
+                </td>
+                <td>
+                    <textarea name="address" id="add"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="">sport</label>
+                </td>
+                <td>
+                    <select name="" id="">
+                        <option value="">cricket</option>
+                        <option value="">kho-kho</option>
+                        <option value="">Volleyboll</option>
+                        <option value="">football</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="fruit">frutit</label>
+                </td>
+                <td>
+                <input type="text" list="fruit">
+                <datalist id="fruit">
+                    <option value="apple"></option>
+                     <option value="avaacindo"></option>
+                         <option value="banna"></option>
+
+                </datalist>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                   <label for="img">Uplod the image</label>
+                </td>
+                <td>
+                    <input type="image" id="img" required src="https://documents.iplt20.com/ipl/IPLHeadshot2025/2.png" height="100" width="100">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="file">upload the file</label>
+                </td>
+                <td>
+                    <input type="file" id="file" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="lang">languages</label>
+                </td>
+                <td>
+                    <input type="checkbox" id="lang" name="languages" value="HTML" required>HTML
+                    <input type="checkbox" id="lang" name="languages1" value="CSS" required>CSS
+                     <input type="checkbox" id="lang" name="languages2" value="JS" required>JS
+                </td>
+            </tr>
+            <TR>
+                <TD>
+                    <label for="">gender</label>
+                </TD>------------------------`  
+                <td>
+                    <input type="radio" name="gender" value="male">male
+                    <input type="radio" name="gender" value="female">female
+                    <input type="radio" name="gender" value="other">other
+                </td>
+            </TR>
+             <tr>
+                <td>
+                    <button type="">login</button>
+                </td>
+                <td>
+                    <input type="reset" value="cancel">
+                </td>
+            </tr>
+        </table>
+
+    </fieldset>
+ </form>   
+</body>
+
+</html>
